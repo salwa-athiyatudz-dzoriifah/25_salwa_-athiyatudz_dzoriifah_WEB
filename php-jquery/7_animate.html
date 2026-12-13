@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Animate</title>
+
+    <link rel="stylesheet" href="styleAnimate.css">
+    <script src="jquery-4.1.0.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            $("button").click(function() {
+                $("div").animate({left: '300px'});
+            });
+        });
+    </script>
+</head>
+<body>
+    <button type="button">Start Animation</button>
+    <div class="box"></div>
+</body>
+</html>
